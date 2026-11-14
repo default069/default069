@@ -59,8 +59,8 @@ My goal is to become a strong backend developer, build reliable and scalable ser
 
 ### 🖥️ Operating Systems
 
-* Linux (Fedora 44)
-* Terminal / Shell usage
+* Linux (Omarchy)
+* Terminal / ghostty
 
 ### 🧠 Currently Learning
 
